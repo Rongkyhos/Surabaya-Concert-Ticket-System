@@ -1,5 +1,5 @@
 
-# Surabaya Concert Ticket System
+# Surabaya Concert Ticket System (Project UAS)
 
 A console-based concert ticket management system built with Python.
 
