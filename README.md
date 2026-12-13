@@ -26,7 +26,7 @@ A console-based concert ticket management system built with Python.
 
 ## Requirements
 
-- Python 3
+- Python 3.15
 - No third-party packages required
 
 ## How to Run
