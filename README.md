@@ -2,7 +2,10 @@
 # Surabaya Concert Ticket System (Project UAS)
 
 A console-based concert ticket management system built with Python.
-
+## members
+- Rongky Hosea 3603025035
+- Lyona Vyoletta 3603025004
+- Jeanice Phan 36030250
 ## Features
 
 - Display concert ticket categories, prices, and stock
