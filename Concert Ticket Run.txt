@@ -1,0 +1,70 @@
+Welcome to the Concert Ticket System
+1. Customer Dashboard
+2. Cancel Order
+3. Vendor Dashboard
+4. Exit
+Select an option (1-4): enter your name:enter your age:enter your email:enter your phone number:Name:  Rongku, Age: 10, Email:  rongkyhosea7@gmail.com, Phone: 89678784958
+welcome to the Surabaya Concert
+Available Tickets:
+1. VIP - Harga: 1000000 - Stok: 1000
+2. VVIP - Harga: 2000000 - Stok: 500
+3. Regular - Harga: 50000 - Stok: 2000
+4. Student - Harga: 45000 - Stok: 1500
+Select ticket type (1-4) or 0 to finish: You selected VIP ticket.
+Enter quantity: 1. transfer via virtual account
+2 . transfer via e-wallet
+3. debit card
+4. credit card
+Select payment method (1-4): You selected transfer via virtual account.
+Enter your virtual account number: Your virtual account number is: 12345678
+Select ticket type (1-4) or 0 to finish: Selected Tickets:
+- VIP: 100 pcs
+Total Price: 100000000
+Date: 2026-11-30 Time: 12:21:45
+Payment successful
+Your ticket has been sent to your email.
+Thank you for your purchase! Enjoy the concert.
+
+Sisa stok setelah pembelian/penjualan:
+- VIP: 900 tiket
+- VVIP: 500 tiket
+- Regular: 2000 tiket
+- Student: 1500 tiket
+1. order ticket lagi
+2. Back to menu
+Select an option (1-2): Invalid choice. Please select a valid option.
+1. order ticket lagi
+2. Back to menu
+Select an option (1-2): Welcome to the Concert Ticket System
+1. Customer Dashboard
+2. Cancel Order
+3. Vendor Dashboard
+4. Exit
+Select an option (1-4): Enter the ticket type to cancel (1-4) or 0 to finish: You selected VIP ticket for cancellation.
+Enter quantity to cancel: Cancelled 10 pcs of ticket type 1.
+Enter the ticket type to cancel (1-4) or 0 to finish: 1. cancel ticket lagi
+2. Back to menu
+Select an option (1-2): Welcome to the Concert Ticket System
+1. Customer Dashboard
+2. Cancel Order
+3. Vendor Dashboard
+4. Exit
+Select an option (1-4): Enter operational costs: Total Penjualan: 100000000
+Total Sisa Stok: 4910 tiket
+Sisa stok per jenis tiket:
+- VIP: 910 tiket
+- VVIP: 500 tiket
+- Regular: 2000 tiket
+- Student: 1500 tiket
+Total Pendapatan: 90000000
+Net Profit: 80000000
+Biaya Operational: 10000000
+Cancel Revenue: 10000000
+Margin: 88.88888888888889%
+1. Back to menu
+Select an option (1): Welcome to the Concert Ticket System
+1. Customer Dashboard
+2. Cancel Order
+3. Vendor Dashboard
+4. Exit
+Select an option (1-4): Exiting the system. Goodbye!

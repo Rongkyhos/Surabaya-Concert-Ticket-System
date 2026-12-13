@@ -1,0 +1,46 @@
+{
+  "tickets": [
+    {
+      "jenis": "VIP",
+      "harga": 1000000,
+      "stok": 910
+    },
+    {
+      "jenis": "VVIP",
+      "harga": 2000000,
+      "stok": 500
+    },
+    {
+      "jenis": "Regular",
+      "harga": 50000,
+      "stok": 2000
+    },
+    {
+      "jenis": "Student",
+      "harga": 45000,
+      "stok": 1500
+    }
+  ],
+  "total_penjualan": 100000000,
+  "total_pembatalan": 10000000,
+  "keranjang": {
+    "1": 90
+  },
+  "transaksi": [
+    {
+      "jenis": "pembelian",
+      "tanggal": "2026-11-30T12:32:42",
+      "tiket": "VIP",
+      "jumlah": 100,
+      "harga_satuan": 1000000,
+      "total": 100000000
+    },
+    {
+      "jenis": "pembatalan",
+      "tanggal": "2026-11-30T12:32:52",
+      "tiket": "VIP",
+      "jumlah": 10,
+      "total": 10000000
+    }
+  ]
+}
