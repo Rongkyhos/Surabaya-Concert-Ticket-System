@@ -63,7 +63,8 @@ A console-based concert ticket management system built with Python.
 - `README.md`: project documentation
 - `.gitignore`: excludes selected files from Git
 - `requirements.txt`: dependency information
-
+- `Concert Ticket Database.txt`: database which saved the data, transaction, and new stok
+- 
 ## License
 
 No license has been specified yet.
