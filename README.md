@@ -5,7 +5,7 @@ A console-based concert ticket management system built with Python.
 ## members
 - Rongky Hosea 3603025035
 - Lyona Vyoletta 3603025004
-- Jeanice Phan 36030250
+- Jeanice Phan 3603025033
 ## Features
 
 - Display concert ticket categories, prices, and stock
